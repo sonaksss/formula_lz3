@@ -1,0 +1,17 @@
+#pragma once
+
+#include "formulaTree.h"
+#include "module01_prefix.h"
+#include "module02_postfixTree.h"
+#include "module03_differentiate.h"
+#include "module04_treePostfix.h"
+#include "module05_postfixString.h"
+#include "module06_treeString.h"
+#include "module07_assocParens.h"
+#include "module08_priorityParens.h"
+#include "module09_simplifyTree.h"
+#include "module10_simplifyPostfix.h"
+#include "module11_likeTermsPostfix.h"
+#include "module12_likeTermsTree.h"
+#include "module13_commuteMul.h"
+#include "formulaParser.h"
